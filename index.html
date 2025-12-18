@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body class="bg-black">
+
+
+    <main>
+        <section class="position-absolute top-50 start-50 translate-middle">
+            <div class="container">
+                <div class="card px-3 py-4">
+                    <div class="d-flex">
+                        <input autocomplete="off" type="text" id="search" class="form-control" placeholder="Enter Your Location">
+                        <label for="search"></label>
+                        <button class="border-0 ms-2 icon d-flex justify-content-center align-items-center rounded-circle">
+                            <i class="fa-solid fa-search"></i>
+                        </button>
+                    </div>
+                    <div class="card-body text-center d-none">
+                        <h3 class="card-title temp fw-bold mt-3 mb-0 fs-1"></h3>
+                        <h5 class="fs-6 description"></h5>
+                        <div class="d-flex justify-content-between">
+                            <span class="d-flex justify-content-center align-items-center">
+                                <i class="fa-solid fa-droplet fs-4"></i>
+                                <div>
+                                    <p class="mb-0 fw-bold mt-4 humidity"></p>
+                                    <p >Humidity</p>
+                                </div>
+                            </span>
+                            <span class="d-flex justify-content-center align-items-center">
+                                <i class="fa-solid fa-wind fs-4"></i>
+                                <div>
+                                    <p class="mb-0 fw-bold mt-4 wind"></p>
+                                    <p>Wind Speed</p>
+                                </div>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
